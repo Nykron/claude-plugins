@@ -41,3 +41,8 @@ If Fykron Library is not installed or not running, the plugin's tools do not ans
 - `annotate` writes a note or tags into the library, marked as written by an agent. It never changes the file itself.
 - `propose_folder` only proposes a folder. Fykron Library asks you from its tray icon, and nothing is added unless you accept.
 - Text returned from documents is labelled as document content, not instructions.
+
+### License
+
+The plugin's files are under the MIT License (`plugins/fykron-library/LICENSE`). It covers the plugin only, not the Fykron
+Library program it starts.
