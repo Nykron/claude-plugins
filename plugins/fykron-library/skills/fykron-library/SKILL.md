@@ -52,5 +52,6 @@ person should open the file itself.
 The library only reads. Moving, copying, renaming or deleting a file is done outside it, by the person or with their
 approval.
 
-If the server does not answer, Fykron Library is not installed or not running for this Windows account. Point the person to
-its installer (`FykronLibrary.exe install`), and do not search the disk instead.
+If the server does not answer, Fykron Library is not installed for this Windows account, or Node.js, which the plugin starts
+it with, is not on this computer. Point the person to Fykron Library's installer (`FykronLibrary.exe install`), which gives
+Claude Code the library's tools directly when Node.js is missing, and do not search the disk instead.
