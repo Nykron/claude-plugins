@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fykron-library": {
+      "command": "${LOCALAPPDATA}/Programs/Fykron Library/current/FykronLibrary.exe",
+      "args": ["mcp"]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+# NYKRON plugins for Claude
+
+A plugin marketplace for Claude Code and Claude Cowork.
+
+## fykron-library
+
+Search, read and verify the documents in the folders that Fykron Library keeps on your computer, in Vietnamese and English,
+scanned or typed:
+
+- by words, document numbers, amounts, articles of law (for example "Điều 12"), file names or SHA-256;
+- with the file's path and the place in it (page, sheet, slide or heading) for everything found.
+
+The plugin starts the Fykron Library program already installed for your Windows account
+(`%LOCALAPPDATA%\Programs\Fykron Library\current\FykronLibrary.exe mcp`). Everything runs on your computer. The plugin contains
+no program, no credential and no network address, and nothing it reads leaves your machine.
+
+### Requirements
+
+- Windows, with Fykron Library installed for your account.
+- Claude Code (terminal or the Code tab of the desktop app), or Cowork running on the same computer. Chat on claude.ai in a
+  browser or on a phone cannot start a program on your computer, so the plugin does nothing there.
+
+### Install
+
+In Claude Code:
+
+```
+/plugin marketplace add Nykron/claude-plugins
+/plugin install fykron-library@nykron
+```
+
+In the Claude desktop app: **Customize > Plugins > Add > Add marketplace**, enter `Nykron/claude-plugins`, then install
+**fykron-library**.
+
+If Fykron Library is not installed or not running, the plugin's tools do not answer. Install Fykron Library first.
+
+### What the plugin can do
+
+- Eight tools only read: `search`, `grep`, `read`, `outline`, `find_files`, `status`, `file_info` and `verify`. They answer only
+  about files already in the library, and they never open a file for writing.
+- `annotate` writes a note or tags into the library, marked as written by an agent. It never changes the file itself.
+- `propose_folder` only proposes a folder. Fykron Library asks you from its tray icon, and nothing is added unless you accept.
+- Text returned from documents is labelled as document content, not instructions.
